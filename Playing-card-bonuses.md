@@ -13,4 +13,5 @@ The following bonus values can be given to the ability table of playing cards:
   - Raises Chips to the power of a value
 * `slib_perma_e_mult`
   - Raises Mult to the power of a value
+
 *(All added by Entropy)*
