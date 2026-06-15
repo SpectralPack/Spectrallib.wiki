@@ -1,2 +1,15 @@
 # Welcome to the Spectrallib wiki!
-This wiki contains documentation for features implemented in Spectrallib. etc etc
+This wiki contains documentation for features implemented in Spectrallib. Currently, the library adds the following (documented) mechanics:
+* [Ascended hands](./Ascended-hands)
+* [Blind copying](./Blind-copying)
+* [Deck redeeming](./Deck-redeeming)
+* [Forcetriggering](./Forcetriggering)
+* [Suit levels](./Suit-levels)
+* [Value manipulation](./Value-manipulation)
+* [Voucher unredeeming](./Voucher-unredeeming)
+
+...as well as the following assorted properties:
+* [Blind methods](./Blind-methods)
+* [Calculation return values](./Calculation-return-values)
+* [Hand levelling additions](./Hand-levelling-additions)
+* [Playing card bonuses](./Playing-card-bonuses)
