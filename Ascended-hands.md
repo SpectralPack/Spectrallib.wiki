@@ -1,3 +1,5 @@
+*(mechanic from Cryptlib)*
+
 > [!IMPORTANT]
 > Ascended hands must be enabled by adding `"ascension_power"` to a mod's `spectrallib_features` table, that is:
 > ```lua
