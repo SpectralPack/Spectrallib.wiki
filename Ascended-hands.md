@@ -41,10 +41,12 @@ The function `G.localization.dynamic.ascended_hand_text(hand_text, scoring_hand)
 ## `Spectrallib.ascend(value, asc_power) -> number`
 * `value` number
 * `asc_power?` number
+
 Applies the aforementioned ascension formula to a given value.
 
 ## `Spectrallib.hand_ascension_numbers(hand_name) -> number`
 * `hand_name` string 
+
 The returned number is the "ascension threshold" of a hand; it is one less than the minimum number of cards required for the hand to ascend.
 
 ## `Spectrallib.ascension_power_enabled() -> boolean`
@@ -57,12 +59,14 @@ If returning `true`, all cards count toward ascension power. This function is in
 * `hand_name` - string (hand key)
 * `hand_cards` - list of Cards (all played cards)
 * `hand_scoring_cards` - list of Cards (scoring cards)
+
 Gets the starting ascension power of the current hand. This represents the ascension power that is directly based on the current hand. This function is intended to be hook to allow additional sources to add to this value.
 
 ## `Spectrallib.calculate_bonus_asc_power(hand_name, hand_cards, hand_scoring_cards) -> number`
 * `hand_name` - string (hand key)
 * `hand_cards` - list of Cards (all played cards)
 * `hand_scoring_cards` - list of Cards (scoring cards)
+
 Gets the bonus ascension power of the current hand. This represents the ascension power that is given by external sources. (Example, Cryptid's EXPLOIT://) This function is intended to be hook to allow additional sources to add to this value.
 
 # Hooks
