@@ -26,8 +26,8 @@ Increases the base Ascension Power of a given hand. `asc_power` increases the ha
 *(Added by Entropy)*
 
 ## `Spectrallib.x_levels(args) -> nil`
-Multiplies hand levels by 2. `args` is a table that takes the following fields:
-- `level_up` - (unused number xd)
+Multiplies hand levels by a given number. `args` is a table that takes the following fields:
+- `level_up` - The number to multiply by each hand level.
 - `hands` - A single or list of poker hand keys to level up.
 - `instant` - Optional: If true, no animation plays when this function is called.
 - `from` - Optional: A card or list of cards responsible for the level-up; used in some animations.
