@@ -18,7 +18,7 @@ If the plural notation is of the form `#<plural,singular>%d#`, `singular` will a
 - `vars = {0}`, `"cop#<ies,s>1#"` -> "copies"
 
 ## Grammatical numbers
-This refers to plural notation is of the form `#<plural,%d,multi,%d,multi,...>%d#`. Within the angle brackets, all affixes `multi` correspond to the number `%d` directly to its left. The numbers `%d` are representations of [grammatical numbers](//en.wikipedia.org/wiki/Grammatical_number); where English has singular and plural, several other languages may use more specific grammatical numbers such as a dual and trial, hence the implementation of this extension. Here, only grammatical numbers corresponding to a definite quantity are recognized:
+This refers to plural notation of the form `#<plural,%d,multi,%d,multi,...>%d#`. Within the angle brackets, all affixes `multi` correspond to the number `%d` directly to its left. The numbers `%d` are representations of [grammatical numbers](//en.wikipedia.org/wiki/Grammatical_number); where English has singular and plural, several other languages may use more specific grammatical numbers such as a dual and trial, hence the implementation of this extension. Here, only grammatical numbers corresponding to a definite quantity are recognized:
 - `%d == 1` is singular
 - `%d == 2` is dual
 - `%d == 3` is trial
