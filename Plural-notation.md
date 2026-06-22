@@ -1,4 +1,4 @@
-_(mechanic from Cryptid)_
+_(mechanic from Cryptlib)_
 
 Spectrallib adds **plural notation** for localization, which allows for text to change word affixes based on a given quantity. Plural notation generally takes the form `#<contents>%d#`, where `%d` is an integer and index of `vars` (like `#%d#`). Example use cases include:
 - `"The ant#<s>1# went home"`
