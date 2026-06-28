@@ -4,6 +4,7 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 * [Blind copying](./Blind-copying)
 * [Deck redeeming](./Deck-redeeming)
 * [Forcetriggering](./Forcetriggering)
+* [Fractional and negative antes](./Fractional-and-negative-antes)
 * [Plural notation](./Plural-notation)
 * [Suit and rank levels](./Suit-and-rank-levels)
 * [Value manipulation](./Value-manipulation)
