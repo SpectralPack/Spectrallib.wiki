@@ -15,3 +15,8 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 * [Calculation return values](./Calculation-return-values)
 * [Hand levelling additions](./Hand-levelling-additions)
 * [Playing card bonuses](./Playing-card-bonuses)
+
+The following features are added by Spectrallib, but are not yet documented:
+* Consumable cards in deck (CCD)
+* Additional card buttons
+* Gamesets
