@@ -1,6 +1,6 @@
 *(Suit levels from Entropy; rank levels derived from it)*
 
-**Suits can be levelled up** to increase the amount of chips and/or mult they give. This is done via the function `Spectrallib.level_suit(suit, card, level_amt, chips, mult, instant, display_all)`. Similarly, **ranks can be levelled up** to increase the amount of chips and/or mult they give. This is done via the function `Spectrallib.level_rank(rank, card, level_amt, chips, mult, instant, display_all)` is used; information about both of these functions can be found in the following section.
+**Suits can be levelled up** to increase the amount of chips and/or mult they give. This is done via the function `Spectrallib.level_suit(suit, card, level_amt, chips, mult, instant, display_all)`. Similarly, **ranks can be levelled up** to increase the amount of chips and/or mult they give. This is done via the function `Spectrallib.level_rank(rank, card, level_amt, chips, mult, instant, display_all)`; information about both of these functions can be found in the following section.
 
 When a suit or rank is levelled up, its level and bonus information can be found on a card of said suit.
 
