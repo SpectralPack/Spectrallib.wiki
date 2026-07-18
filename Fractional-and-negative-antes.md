@@ -1,6 +1,6 @@
 _(mechanic from Entropy)_
 
-Spectrallib introduces support for fractional and negative ante values.
+Spectrallib introduces support for **fractional and negative ante values**.
 
 The blind value of a fractional ante is a linear interpolation of the blind values of the integer antes that are directly above and below the fractional ante. For example, on white or red stake, ante 2.5 has a blind value of 1400, which is halfway between 800 (ante 2) and 2000 (ante 3). The interpolation method is defined by `Spectrallib.blind_amount_interpolate(lower, upper, percent)`, where:
 
