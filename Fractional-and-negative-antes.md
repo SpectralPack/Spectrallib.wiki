@@ -6,7 +6,7 @@ The blind value of a fractional ante is a linear interpolation of the blind valu
 
 - `lower` is the blind amount of the integer ante before the fractional ante,
 - `upper` is the blind amount of the integer ante *after* the fractional ante, and
-- `percent` is the "progress" between `lower` and `upper`.
+- `percent` is the fractional component of the fractional ante, or "progress" between `lower` and `upper`.
 
 This function can be overridden to use a different interpolation method, as needed.
 
