@@ -19,4 +19,3 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 The following features are added by Spectrallib, but are not yet documented:
 * Consumable cards in deck (CCD)
 * Additional card buttons
-* Gamesets
