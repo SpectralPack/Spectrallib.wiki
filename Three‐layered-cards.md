@@ -1,6 +1,6 @@
 *(feature from Cryptid)*
 
-To add a third layer to a card, define `soul_pos.extra`, a table with keys `x` and `y`, identical in use with `pos` and `soul_pos`:
+To add a third layer to a center, define `soul_pos.extra`, a table with keys `x` and `y`, identical in use with `pos` and `soul_pos`:
 
 ```lua
 SMODS.Joker {
