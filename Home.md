@@ -7,6 +7,7 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 * [Fractional and negative antes](./Fractional-and-negative-antes)
 * [Plural notation](./Plural-notation)
 * [Suit and rank levels](./Suit-and-rank-levels)
+* [Three-layered cards](./Three%E2%80%90layered-cards)
 * [Value manipulation](./Value-manipulation)
 * [Voucher unredeeming](./Voucher-unredeeming)
 
@@ -19,4 +20,4 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 The following features are added by Spectrallib, but are not yet documented:
 * Consumable cards in deck (CCD)
 * Additional card buttons
-* Three-layered cards
+* Bonus effects
