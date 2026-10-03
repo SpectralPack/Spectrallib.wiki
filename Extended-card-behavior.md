@@ -14,7 +14,7 @@ Additionally, by defining the method `needs_use_button(self, card)`, the visibil
 # CCD
 CCD refers to the ability to apply *any* center to any playing card. When this occurs, the playing card decal (rank and suit) is imposed onto the center's sprite.
 
-In this state, CCD playing cards can be emplaced in any card area and the behaviour of the center it has will be present. For example, Joker-CCD playing cards will not be calculated during scoring if in `G.hand`, but _will_ be calculated during scoring if in `G.jokers`. As another example, useable-CCD playing cards can be used in `G.hand`, in which case the card will be removed as usual due to usage.
+In this state, the behaviour of the center that a CCD card has will be present. For example, Joker-CCD playing cards will not be calculated during scoring if in `G.hand`, but _will_ be calculated during scoring if in `G.jokers`. As another example, useable-CCD playing cards can be used in `G.hand`, in which case the card will be removed as usual due to usage.
 
 To apply a center to a playing card, call the method `Card:set_ability(center)`, where `center` is a key or value in `G.P_CENTERS`.
 
