@@ -22,3 +22,6 @@ This wiki contains documentation for features implemented in Spectrallib. Curren
 * [Calculation return values](./Calculation-return-values)
 * [Hand levelling additions](./Hand-levelling-additions)
 * [Playing card bonuses](./Playing-card-bonuses)
+
+Not yet documented:
+* Card protection
